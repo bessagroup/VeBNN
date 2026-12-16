@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the ICML 2026 paper below."
+title: "VeBNN"
+authors:
+  - family-names: Yi
+    given-names: Jiaxiang
+  - family-names: Bessa
+    given-names: Miguel Anibal
+repository-code: "https://github.com/bessagroup/VeBNN"
+url: "https://bessagroup.github.io/VeBNN/"
+license: BSD-3-Clause
+preferred-citation:
+  type: conference-paper
+  title: "Cooperative Variance Estimation and Bayesian Neural Networks for Disentangling Aleatoric and Epistemic Uncertainties"
+  authors:
+    - family-names: Yi
+      given-names: Jiaxiang
+    - family-names: Bessa
+      given-names: Miguel Anibal
+  collection-title: "Proceedings of the 43rd International Conference on Machine Learning"
+  collection-type: proceedings
+  conference:
+    name: "International Conference on Machine Learning (ICML)"
+  publisher:
+    name: PMLR
+  volume: 306
+  start: 148736
+  end: 148773
+  year: 2026
+  url: "https://proceedings.mlr.press/v306/yi26a.html"

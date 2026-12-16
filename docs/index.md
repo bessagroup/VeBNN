@@ -9,11 +9,11 @@
 # What is VeBNN?
 
 | [**GitHub**](https://github.com/bessagroup/VeBNN.git)
-| [**arXiv**](https://arxiv.org/abs/2505.02743) |
+| [**ICML 2026 (PMLR)**](https://proceedings.mlr.press/v306/yi26a.html) | [**arXiv**](https://arxiv.org/abs/2505.02743) |
 
 ## Summary
 
-`VeBNN` provides the implementation for the paper [Cooperative variance estimation and Bayesian neural networks disentangle aleatoric and epistemic uncertainties](https://arxiv.org/abs/2505.02743).
+`VeBNN` provides the implementation for the paper [Cooperative Variance Estimation and Bayesian Neural Networks for Disentangling Aleatoric and Epistemic Uncertainties](https://proceedings.mlr.press/v306/yi26a.html), published at the 43rd International Conference on Machine Learning (ICML 2026).
 
 
 
@@ -48,6 +48,24 @@ They iteratively refine each other, resulting in:
 **Illustrative example**
 
 
+
+## Citation
+
+If you use `VeBNN` in your research, please cite the ICML 2026 paper:
+
+```bibtex
+@InProceedings{pmlr-v306-yi26a,
+  title     = {Cooperative Variance Estimation and {B}ayesian Neural Networks for Disentangling Aleatoric and Epistemic Uncertainties},
+  author    = {Yi, Jiaxiang and Bessa, Miguel Anibal},
+  booktitle = {Proceedings of the 43rd International Conference on Machine Learning},
+  pages     = {148736--148773},
+  year      = {2026},
+  volume    = {306},
+  series    = {Proceedings of Machine Learning Research},
+  publisher = {PMLR},
+  url       = {https://proceedings.mlr.press/v306/yi26a.html}
+}
+```
 
 ## Community Support
 
