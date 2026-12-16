@@ -23,7 +23,7 @@
       
       
       <link rel="icon" href="assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.0">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
       
@@ -31,10 +31,10 @@
       
     
     
-      <link rel="stylesheet" href="assets/stylesheets/main.618322db.min.css">
+      <link rel="stylesheet" href="assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -348,6 +348,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#citation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Citation
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#community-support" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -512,9 +523,9 @@
 
 <h1 id="what-is-vebnn">What is VeBNN?<a class="headerlink" href="#what-is-vebnn" title="Permanent link">¤</a></h1>
 <p>| <a href="https://github.com/bessagroup/VeBNN.git"><strong>GitHub</strong></a>
-| <a href="https://arxiv.org/abs/2505.02743"><strong>arXiv</strong></a> |</p>
+| <a href="https://proceedings.mlr.press/v306/yi26a.html"><strong>ICML 2026 (PMLR)</strong></a> | <a href="https://arxiv.org/abs/2505.02743"><strong>arXiv</strong></a> |</p>
 <h2 id="summary">Summary<a class="headerlink" href="#summary" title="Permanent link">¤</a></h2>
-<p><code>VeBNN</code> provides the implementation for the paper <a href="https://arxiv.org/abs/2505.02743">Cooperative variance estimation and Bayesian neural networks disentangle aleatoric and epistemic uncertainties</a>.</p>
+<p><code>VeBNN</code> provides the implementation for the paper <a href="https://proceedings.mlr.press/v306/yi26a.html">Cooperative Variance Estimation and Bayesian Neural Networks for Disentangling Aleatoric and Epistemic Uncertainties</a>, published at the 43rd International Conference on Machine Learning (ICML 2026).</p>
 <h2 id="statement-of-need">Statement of need<a class="headerlink" href="#statement-of-need" title="Permanent link">¤</a></h2>
 <p>Real-world data contains <strong>aleatoric uncertainty</strong> — irreducible noise caused by imperfect measurements or incomplete knowledge of the data-generating process. Mean variance estimation (MVE) networks can learn this type of uncertainty but require ad-hoc regularization strategies to avoid overfitting and are unable to predict epistemic uncertainty (model uncertainty). Conversely, Bayesian neural networks predict epistemic uncertainty but are notoriously difficult to train due to the approximate nature of Bayesian inference. VeBNN introduces a <strong>cooperative training strategy</strong> between:</p>
 <ul>
@@ -538,6 +549,20 @@
 <p><strong>Authorship</strong>:
 - This repo is developed <a href="https://scholar.google.com/citations?user=LM6O83QAAAAJ&amp;hl=en">Jiaxiang Yi</a>, a PhD candidate of Delft University of Technology, based on his research context.</p>
 <p><strong>Illustrative example</strong></p>
+<h2 id="citation">Citation<a class="headerlink" href="#citation" title="Permanent link">¤</a></h2>
+<p>If you use <code>VeBNN</code> in your research, please cite the ICML 2026 paper:</p>
+<div class="highlight"><pre><span></span><code><span class="nc">@InProceedings</span><span class="p">{</span><span class="nl">pmlr-v306-yi26a</span><span class="p">,</span>
+<span class="w">  </span><span class="na">title</span><span class="w">     </span><span class="p">=</span><span class="w"> </span><span class="s">{Cooperative Variance Estimation and {B}ayesian Neural Networks for Disentangling Aleatoric and Epistemic Uncertainties}</span><span class="p">,</span>
+<span class="w">  </span><span class="na">author</span><span class="w">    </span><span class="p">=</span><span class="w"> </span><span class="s">{Yi, Jiaxiang and Bessa, Miguel Anibal}</span><span class="p">,</span>
+<span class="w">  </span><span class="na">booktitle</span><span class="w"> </span><span class="p">=</span><span class="w"> </span><span class="s">{Proceedings of the 43rd International Conference on Machine Learning}</span><span class="p">,</span>
+<span class="w">  </span><span class="na">pages</span><span class="w">     </span><span class="p">=</span><span class="w"> </span><span class="s">{148736--148773}</span><span class="p">,</span>
+<span class="w">  </span><span class="na">year</span><span class="w">      </span><span class="p">=</span><span class="w"> </span><span class="s">{2026}</span><span class="p">,</span>
+<span class="w">  </span><span class="na">volume</span><span class="w">    </span><span class="p">=</span><span class="w"> </span><span class="s">{306}</span><span class="p">,</span>
+<span class="w">  </span><span class="na">series</span><span class="w">    </span><span class="p">=</span><span class="w"> </span><span class="s">{Proceedings of Machine Learning Research}</span><span class="p">,</span>
+<span class="w">  </span><span class="na">publisher</span><span class="w"> </span><span class="p">=</span><span class="w"> </span><span class="s">{PMLR}</span><span class="p">,</span>
+<span class="w">  </span><span class="na">url</span><span class="w">       </span><span class="p">=</span><span class="w"> </span><span class="s">{https://proceedings.mlr.press/v306/yi26a.html}</span>
+<span class="p">}</span>
+</code></pre></div>
 <h2 id="community-support">Community Support<a class="headerlink" href="#community-support" title="Permanent link">¤</a></h2>
 <p>If you find any <strong>issues, bugs or problems</strong> with this package, please use the <a href="https://github.com/bessagroup/VeBNN/issues">GitHub issue tracker</a> to report them.</p>
 <h2 id="license">License<a class="headerlink" href="#license" title="Permanent link">¤</a></h2>
@@ -593,10 +618,10 @@
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": ".", "features": ["navigation.sections", "toc.integrate", "header.autohide", "content.code.copy"], "search": "assets/javascripts/workers/search.7a47a382.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": ".", "features": ["navigation.sections", "toc.integrate", "header.autohide", "content.code.copy"], "search": "assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="assets/javascripts/bundle.e71a0d61.min.js"></script>
+      <script src="assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
         <script src="_static/mathjax.js"></script>
       
